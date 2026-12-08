@@ -1,0 +1,5 @@
+<<<<<<< HEAD
+Hello, Git!
+=======
+Hi there!
+>>>>>>> 1faa44eae45d8df82850da3db39a33aaae08929b
